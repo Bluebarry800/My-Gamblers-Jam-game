@@ -7,10 +7,7 @@ const k = kaplay({
 	touchToMouse: true,
 	debug: true,
 	buttons: {
-		jump: {
-			keyboard: ["space", "up"],
-			mouse: "left",
-		}
+		
 	}
 });
 
