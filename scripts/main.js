@@ -1,3 +1,3 @@
-import kaplay from "scripts/kaplayCTX.js";
+import k from "scripts/kaplayCTX.js";
 
 
